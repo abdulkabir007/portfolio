@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ahmed Kabir Alam – Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+:root {
+    --primary:#2563eb;
+    --primary-dark:#1d4ed8;
+    --secondary:#64748b;
+    --light:#f8fafc;
+    --dark:#1e293b;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+    font-family:'Segoe UI',system-ui,sans-serif;
+    background:linear-gradient(135deg,#f0f9ff,#e0f2fe);
+    padding:20px;
+    color:var(--dark);
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:#fff;
+    border-radius:16px;
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+    overflow:hidden;
+}
+
+/* ===== HEADER ===== */
+
+.header{
+    background:linear-gradient(135deg,var(--primary),var(--primary-dark));
+    color:#fff;
+    padding:50px 40px;
+    text-align:center;
+}
+
+.header h1{font-size:2.8rem}
+.title{font-size:1.4rem;margin-top:8px}
+.tagline{
+    margin-top:15px;
+    display:inline-block;
+    background:rgba(255,255,255,.15);
+    padding:8px 18px;
+    border-radius:50px;
+}
+
+.contact-info{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:22px;
+    margin-top:25px;
+}
+
+.contact-item{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+/* ===== BUTTONS ===== */
+
+.btn-container{
+    text-align:center;
+    padding:30px;
+    border-bottom:1px solid #e2e8f0;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:14px 30px;
+    background:linear-gradient(135deg,var(--primary),var(--primary-dark));
+    color:#fff;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:500;
+    margin:5px;
+}
+
+.btn-secondary{
+    background:#fff;
+    color:var(--primary);
+    border:1px solid var(--primary);
+}
+
+.btn:hover{transform:translateY(-2px)}
+
+/* ===== CONTENT ===== */
+
+.content{padding:50px 40px}
+
+.section{margin-bottom:60px}
+
+.section h2{
+    border-bottom:3px solid var(--primary);
+    padding-bottom:12px;
+    margin-bottom:30px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+/* ===== PROJECT GRID ===== */
+
+.project{
+    background:var(--light);
+    border-left:4px solid var(--primary);
+    border-radius:12px;
+    padding:25px;
+    margin-bottom:35px;
+    box-shadow:0 4px 6px rgba(0,0,0,.04);
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:420px 1fr;
+    gap:25px;
+    align-items:center;
+}
+
+.project-images{
+    display:grid;
+    gap:12px;
+}
+
+.project-images img{
+    width:100%;
+    border-radius:10px;
+    cursor:pointer;
+    border:1px solid #e2e8f0;
+    transition:.2s;
+}
+
+.project-images img:hover{transform:scale(1.02)}
+
+.project h3{font-size:1.3rem}
+.meta{color:var(--secondary);margin-bottom:12px}
+
+.project ul{padding-left:18px;color:#475569}
+.project ul li{margin-bottom:8px}
+
+.project a{
+    display:inline-block;
+    margin-top:12px;
+    font-weight:500;
+    color:var(--primary);
+    text-decoration:none;
+}
+
+/* ===== LIGHTBOX ===== */
+
+.lightbox{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.8);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+
+.lightbox img{
+    max-width:90%;
+    max-height:90%;
+    border-radius:12px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:900px){
+    .project-grid{grid-template-columns:1fr}
+    .content{padding:30px 20px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+    <h1>Ahmed Kabir Alam</h1>
+    <div class="title">Full Stack Developer, AI Engineer</div>
+    <div class="tagline">12+ Years of Enterprise Software Development</div>
+    <div class="contact-info">
+        <div class="contact-item"><i class="fas fa-envelope"></i> abdul_kabir@hotmail.com</div>
+        <div class="contact-item"><i class="fas fa-phone"></i> +971 55 610 0338</div>
+        <div class="contact-item"><i class="fas fa-map-marker-alt"></i> Dubai, UAE</div>
+        <div class="contact-item"><i class="fab fa-linkedin"></i> linkedin.com/in/abdulkabir007</div>
+    </div>
+</div>
+
+<div class="btn-container">
+    <a href="#portfolio" class="btn">
+        <i class="fas fa-layer-group"></i> View Portfolio
+    </a>
+    <a href="https://abdulkabir007.github.io/cv/" class="btn btn-secondary" target="_blank">
+        <i class="fas fa-eye"></i> Resume
+    </a>
+</div>
+
+<div class="content" id="portfolio">
+
+<div class="section">
+<h2><i class="fas fa-robot"></i> Portfolio</h2>
+
+<div class="project">
+<div class="project-grid">
+
+<div class="project-images">
+    <img src="images/cv-upload.png" onclick="openLightbox(this.src)">
+</div>
+
+<div>
+<h3>CV Insight AI – Resume Analysis Platform</h3>
+<div class="meta">React · Node.js · OpenAI · Docker . OpenAI Api (gpt-4o-mini)</div>
+<ul>
+<li>AI-powered resume analysis for all professions</li>
+<li>PDF/DOC upload, ATS scoring, structured insights</li>
+<li>Deployed on Linux VPS using Docker</li>
+</ul>
+<a href="https://demo.247exclusivedeals.com" target="_blank">🔗 Live Demo</a>
+</div>
+
+</div>
+</div>
+
+<div class="project">
+<div class="project-grid">
+
+<div class="project-images">
+    <img src="images/m4l-home.png" onclick="openLightbox(this.src)">
+</div>
+
+<div>
+<h3>M4L.com – Enterprise E-Commerce</h3>
+<div class="meta">ASP.NET Core · SQL Server</div>
+<ul>
+<li>High-scale eCommerce platform</li>
+<li>Catalog, cart, checkout & orders, paypal, authorize.net payment gateway</li>
+</ul>
+<a href="https://m4l.com" target="_blank">🔗 Live Website</a>
+</div>
+
+</div>
+</div>
+
+
+<div class="project">
+<div class="project-grid">
+
+<div class="project-images">
+    <img src="images/daralber-home.png" onclick="openLightbox(this.src)">
+</div>
+
+<div>
+<h3>Dar Al Ber Society – Donation Platform</h3>
+<div class="meta">ASP.NET · SQL Server · SAP · Payments</div>
+<ul>
+<li>Enterprise charity platform handling high traffic</li>
+<li>Donation workflows, carts, approvals, payment gateways</li>
+<li>SAP Business One integration</li>
+</ul>
+<a href="https://preview.daralber.ae/en" target="_blank">🔗 Preview</a>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+<img id="lightbox-img">
+</div>
+
+<script>
+function openLightbox(src){
+    document.getElementById('lightbox-img').src = src;
+    document.getElementById('lightbox').style.display = 'flex';
+}
+function closeLightbox(){
+    document.getElementById('lightbox').style.display = 'none';
+}
+</script>
+
+</body>
+</html>
